@@ -20,19 +20,16 @@ export function EtikettBugg() {
 
 // Fel 3
 export function KlammerBugg() {
-  return <p>formatPris(40)</p>;
+  return <p>{formatPris(40)}</p>;
 }
-void formatPris; // (hindrar varning om oanvänd import tills du rättat fel 3)
 
 // Fel 4
 export function StilBugg() {
-  // @ts-expect-error style vill ha ett objekt. Ta bort kommentaren när du rättat felet.
-  return <p style="color: red">Varning</p>;
+  return <p style={{color: "red"}}>Varning</p>;
 }
 
 // Fel 5
-export const laddaKnapp = () => <button type="button">Ladda</button>;
+export const LaddaKnapp = () => <button type="button">Ladda</button>;
 export function VersalBugg() {
-  // @ts-expect-error liten bokstav = HTML-tagg. Ta bort kommentaren när du rättat felet.
-  return <laddaKnapp />;
+  return <LaddaKnapp />;
 }
