@@ -1,3 +1,4 @@
+import { formatPris } from "../utils/format";
 // Steg 4 · En komponent som använder en annan funktion (formatPris från steg 1).
 // UPPGIFT: Bygg ett kort med <article className="kort"> som innehåller:
 //   - <div className="kort__bild" aria-hidden="true"> med emojin 🔧
@@ -7,5 +8,11 @@
 // Glöm inte att importera formatPris:
 // import { formatPris } from "../utils/format.ts";
 export default function PrylKort() {
-  return <div>Kort kommer här</div>;
+  return (
+    <article className="kort">
+      <h3>Borrmaskin</h3>
+      <p className="kort__kategori">Verktyg</p>
+      <p className="kort__pris">{formatPris(40)} per dag</p>
+    </article>  
+  );
 }
